@@ -24,7 +24,7 @@
     - I'm always happy to help
 - 📫 How to reach me: ...
     - Email: owen.rabe@icloud.com
-    - Discord: AgentOJR#6969
+    - Discord: @AgentOJR
     
 ## 
 [![Owen's GitHub stats](https://github-readme-stats.vercel.app/api?username=agentojr&show_icons=true&theme=onedark)](https://github.com/anuraghazra/github-readme-stats)
