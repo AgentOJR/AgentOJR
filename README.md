@@ -23,7 +23,7 @@
     - Anything
     - I'm always happy to help
 - 📫 How to reach me: ...
-    - Email: owen.rabe@icloud.com
+    - Email: owen@owenrabe.com
     - Discord: @AgentOJR
     
 ## 
